@@ -30,4 +30,6 @@ skills-lock.json
 # Build and tooling artifacts
 build/
 dist/
+node_modules/
 *.egg-info/
+server*.log
